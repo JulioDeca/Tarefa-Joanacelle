@@ -24,7 +24,7 @@ imposto = valor_produto * 0.08
 valor_final = valor_produto + imposto
 print("O valor final do produto com imposto é:", valor_final)
 
-# D)
+# D) Calculadora de subtracao
 
 numero1 = int(input("Digite o primeiro número: "))
 numero2 = int(input("Digite o segundo número: "))   
@@ -32,20 +32,20 @@ numero2 = int(input("Digite o segundo número: "))
 resultado = numero1 - numero2
 print("A subtração dos dois números é:", resultado)
 
-# E)
+# E) Calculadora de IMC
 
 numero_altura = float(input("Digite a altura da pessoa em metros: "))
 peso_pessoa = float(input("Digite o peso da pessoa em kg: "))
 imc = peso_pessoa / (numero_altura ** 2)
 print("O Índice de Massa Corporal (IMC) da pessoa é:", imc)
 
-# F)
+# F) Conversao de Celsius para Fahrenheit
 
 celsius = float(input("Digite a temperatura em Celsius: "))
 fahrenheit = (celsius * 9/5) + 32
 print("A temperatura em Fahrenheit é:", fahrenheit)
 
-# G)
+# G) Calculadora de hora trabalhada
 
 horas_trabalhadas = float(input("Digite o número de horas trabalhadas: "))
 valor_hora = float(input("Digite o valor da hora de trabalho: "))
